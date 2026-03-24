@@ -1,0 +1,357 @@
+<!DOCTYPE html>   
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Valeska ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        :root { 
+            --rojo: #ff3b3b; 
+            --rojo-oscuro: #8b0000; 
+            --rosita: #ff8fa3;
+        }
+        
+        * {
+            cursor: url('https://cur.cursors-4u.net/symbols/sym-8/sym761.cur'), auto; 
+            box-sizing: border-box;
+        }
+
+       body { 
+    margin: 0; 
+    background: 
+        linear-gradient(
+            rgba(255, 182, 193, 0.3), 
+            rgba(255, 105, 135, 0.4)
+        ),
+        url('C:\Users\USER\Downloads\puchen4.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white; 
+    font-family: 'Quicksand', sans-serif;
+   overflow-x: hidden;
+overflow-y: auto;
+    text-align: center; 
+}
+        body::before {
+            content: "";
+            position: fixed;
+            width: 100%;
+            height: 100%;
+           background: radial-gradient(circle, rgba(255,182,193,0.4) 1px, transparent 1px);
+            background-size: 40px 40px;
+            animation: brilloMove 10s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes brilloMove {
+            from { background-position: 0 0; }
+            to { background-position: 200px 200px; }
+        }
+
+        h1, h2 {
+            font-family: 'Pacifico', cursive;
+            text-shadow: 0 0 10px var(--rosita), 0 0 20px rgba(255,0,0,0.5);
+        }
+
+        .oculto { display: none !important; }
+
+        .pantalla { 
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            padding: 20px; 
+        }
+
+        button.principal { 
+            background: linear-gradient(145deg, var(--rojo), var(--rosita));
+            color: white; 
+            border: none;
+            padding: 15px 35px; 
+            border-radius: 30px; 
+            cursor: pointer; 
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 0 20px rgba(255,0,0,0.5);
+            transition: 0.3s;
+        }
+
+        button.principal:hover { 
+            transform: scale(1.1);
+            box-shadow: 0 0 30px var(--rosita);
+        }
+
+        .contenedor-pastel { 
+            position: relative; 
+            width: 320px; 
+            height: 320px; 
+            margin: 20px auto; 
+            border-radius: 50%;
+            box-shadow: 0 0 40px rgba(255,0,0,0.6);
+        }
+
+        .img-pastel { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            border-radius: 50%; 
+            border: 5px solid var(--rosita);
+        }
+
+        .vela { 
+            position: absolute; 
+            width: 8px; 
+            height: 35px; 
+            background: #fff176; 
+            border-radius: 4px; 
+            transform: translate(-50%, -100%); 
+        }
+
+        .fuego { 
+            width: 10px; 
+            height: 15px; 
+            background: orange; 
+            border-radius: 50%; 
+            position: absolute; 
+            top: -15px; 
+            animation: flicker 0.3s infinite alternate; 
+        }
+
+        @keyframes flicker { 
+            from { transform: scale(1); } 
+            to { transform: scale(1.4); } 
+        }
+
+        .gif-volador { 
+            position: absolute; 
+            width: 100px; 
+            height: 100px; 
+            object-fit: contain; 
+            bottom: -120px; 
+            cursor: pointer;
+            animation: volarArriba 6s linear forwards;
+            filter: drop-shadow(0 0 15px var(--rosita));
+        }
+
+        @keyframes volarArriba {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-115vh); opacity: 0; }
+        }
+
+        .gif-corazon-final { 
+            position: absolute; 
+            width: 130px; 
+            height: 130px; 
+            cursor: pointer; 
+            filter: drop-shadow(0 0 25px gold); 
+            animation: brillar 1s infinite alternate; 
+        }
+
+        @keyframes brillar { 
+            from { transform: scale(1); } 
+            to { transform: scale(1.2); } 
+        }
+
+        .confeti { 
+            position: absolute; 
+            width: 10px; 
+            height: 10px; 
+            background: var(--rojo); 
+            border-radius: 50%; 
+        }
+
+        .carta-texto { 
+    background: rgba(255,255,255,0.18); 
+    color: black; 
+    padding: 30px; 
+    border-radius: 25px; 
+    max-width: 500px; 
+    max-height: 70vh; 
+    overflow-y: auto; 
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px rgba(255,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.3);
+    line-height: 1.8;
+    text-align: left;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--rosita) transparent;
+}
+.carta-texto::-webkit-scrollbar {
+    width: 6px;
+}
+
+.carta-texto::-webkit-scrollbar-thumb {
+    background: var(--rosita);
+    border-radius: 10px;
+}
+
+    </style>
+</head>
+<body>
+
+<audio id="musica" loop>
+    <source src="Zoé - Love (Lyrics).mp3" type="audio/mpeg">
+</audio>
+
+<div id="p1" class="pantalla">
+    <h1>¿VALESKA, ESTÁS LISTA? ❤️</h1>
+    <button id="btnSi" class="principal" onmouseover="moverBoton()" onclick="ir(1,2)">SÍ, EMPEZAR</button>
+</div>
+
+<div id="p2" class="pantalla oculto">
+    <h1>¡TUS 17 VELITAS! 🎂</h1>
+    <div class="contenedor-pastel" id="pastelArea" onclick="ponerVela(event)">
+        <img src="pastel.gif" class="img-pastel">
+        <div id="capaVelas"></div>
+    </div>
+    <h2 id="txtVelas">0 / 17</h2>
+    <button id="btnP" class="principal oculto" onclick="ir(2,3)">SIGUIENTE</button>
+</div>
+
+<div id="p3" class="pantalla oculto">
+    <h1 style="z-index: 10;">¡REVIENTA LOS PUSHEENS!</h1>
+    <div id="zona-globos" style="width: 100%; height: 100%; position: absolute; top: 0; left: 0;"></div>
+</div>
+
+<div id="p4" class="pantalla oculto">
+    <h1>¡ATRAPA EL DESTELLO DORADO!</h1>
+    <div id="zona-corazon" style="width: 100%; height: 100%; position: absolute; top: 0; left: 0;"></div>
+</div>
+
+<div id="p5" class="pantalla oculto">
+    <div class="carta-texto">
+<p style="font-style: italic; text-align: center;">
+    “Y en la dulzura de la amistad, que haya risas y placeres compartidos; porque en el rocío de las pequeñas cosas, el corazón encuentra su mañana y se refresca.”
+<br>— Khalil Gibran
+</p>
+        <p> Valeska, </p>
+
+<p> A veces me pongo a pensar en cómo empezó todo, y me doy cuenta de que no fue algo enorme, incluso te podria decir que simplemente fue suerte, que simplemente pasó. Como pasan las cosas que terminan siendo importantes de verdad. Poco a poco, te volviste alguien esencial para mí. </p>
+
+<p> Eres de esas personas que no necesitan intentar demasiado para hacer que todo se sienta mejor. Tu presencia tiene algo especial, algo que calma, que acompaña, que hace que incluso los momentos más simples se queden guardados como recuerdos bonitos. </p>
+
+<p> Contigo aprendí que la amistad también puede sentirse como un hogar. Uno donde no tienes que fingir, donde puedes ser tú sin miedo, donde cada risa se siente sincera y cada momento tiene valor. </p>
+
+<p> Me gusta pensar en todas las veces que hablamos, en lo natural que se siente todo contigo, en cómo, sin darme cuenta, te volviste alguien a quien realmente quiero cuidar. Porque sí, eres importante para mí, más de lo que a veces sé explicar con palabras. </p>
+
+<p> También me doy cuenta de que hay personas que llegan a tu vida y cambian algo dentro de ti. Algo que te impulsa ser una mejor persona en distintas circunstancias. Y tú hiciste eso conmigo. Hiciste que valore más los pequeños momentos, que sonría más fácil, que sienta más. </p>
+
+<p> Hoy cumples 17, y aunque es solo un número, sé que representa todo lo que eres y todo lo que aún te falta por vivir. Y si hay algo que quiero para ti, es que nunca dudes de lo mucho que vales. Porque eres una persona increíble, de verdad. </p>
+
+<p> Gracias por estar, por existir en mi vida, por cada momento compartido. Gracias por ser tú.</p>
+
+<p>Y ojalá este sea solo uno de muchos cumpleaños donde pueda seguir diciéndote lo importante que eres.</p>
+
+<p>Feliz cumpleaños, Valeska ❤️</p>
+        <button class="principal" onclick="ir(5,6)">FINAL</button>
+    </div>
+</div>
+
+<div id="p6" class="pantalla oculto">
+    <img src="flor.gif" style="width: 280px; border-radius: 20px;">
+    <h1>🌹 ¡FELICIDADES VALESKA! 🌹</h1>
+    <button class="principal" onclick="location.reload()">REPETIR</button>
+</div>
+
+<script>
+let esc = 0, vCount = 0, gCount = 0;
+let intervaloGlobos;
+const mus = document.getElementById('musica');
+
+function moverBoton() {
+    if (esc < 5) {
+        const b = document.getElementById('btnSi');
+        b.style.position = 'absolute';
+        b.style.left = Math.random()*80 + 'vw'; 
+        b.style.top = Math.random()*80 + 'vh';
+        esc++;
+    }
+}
+
+function ir(o, m) {
+    if(o === 1) mus.play();
+    document.getElementById('p'+o).classList.add('oculto');
+    document.getElementById('p'+m).classList.remove('oculto');
+    if(m === 3) iniciarJuegoGlobos();
+    if(m === 4) spawnCorazon();
+}
+
+function ponerVela(e) {
+    if (vCount < 17) {
+        vCount++;
+        const rect = e.currentTarget.getBoundingClientRect();
+        const v = document.createElement('div');
+        v.className = 'vela';
+        v.style.left = (e.clientX - rect.left) + 'px';
+        v.style.top = (e.clientY - rect.top) + 'px';
+        v.innerHTML = '<div class="fuego"></div>';
+        document.getElementById('capaVelas').appendChild(v);
+        document.getElementById('txtVelas').innerText = vCount + " / 17";
+        if(vCount === 17) {
+            lanzarConfeti();
+            document.getElementById('btnP').classList.remove('oculto');
+        }
+    }
+}
+
+function lanzarConfeti() {
+    for(let i=0; i<45; i++) {
+        const c = document.createElement('div');
+        c.className = 'confeti';
+        c.style.left = Math.random()*100 + 'vw';
+        c.style.top = '-10px';
+        document.body.appendChild(c);
+        c.animate([{ top: '-10px' }, { top: '100vh' }], { duration: Math.random()*2000 + 1000 });
+        setTimeout(() => c.remove(), 3000);
+    }
+}
+
+function iniciarJuegoGlobos() {
+    intervaloGlobos = setInterval(spawnGloboVolador, 1000);
+}
+
+function spawnGloboVolador() {
+    if(document.getElementById('p3').classList.contains('oculto')) {
+        clearInterval(intervaloGlobos);
+        return;
+    }
+    const g = document.createElement('img');
+    g.className = 'gif-volador';
+    g.src = 'puchen1.gif'; 
+    g.style.left = Math.random()*85 + 5 + 'vw';
+    g.onclick = () => {
+        gCount++;
+        g.style.display = 'none';
+        if(gCount === 10) {
+            clearInterval(intervaloGlobos);
+            ir(3,4);
+        }
+    };
+    document.getElementById('zona-globos').appendChild(g);
+    setTimeout(() => { if(g.parentNode) g.remove(); }, 6000);
+}
+
+function spawnCorazon() {
+    const c = document.createElement('img');
+    c.className = 'gif-corazon-final';
+    c.src = 'puchen4.jpg'; 
+    c.style.left = Math.random()*75 + 5 + 'vw'; 
+    c.style.top = Math.random()*65 + 10 + 'vh';
+    c.onclick = () => { c.remove(); ir(4,5); };
+    document.getElementById('zona-corazon').appendChild(c);
+    setTimeout(() => { 
+        if(!document.getElementById('p4').classList.contains('oculto')) { 
+            c.remove(); 
+            spawnCorazon(); 
+        } 
+    }, 900);
+}
+</script>
+</body>
+</html>
